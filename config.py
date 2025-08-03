@@ -1,0 +1,3 @@
+SHARED_SECRET = b'supersecurekey123'
+MCAST_GRP = '224.1.1.1'
+MCAST_PORT = 5007
